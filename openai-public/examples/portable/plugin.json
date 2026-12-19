@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "markdown-logic-public",
-  "version": "0.3.8",
-  "description": "Convert your Markdown into PDF, DOCX, HTML or EPUB\u2014no Markdown Logic account required.",
+  "version": "0.3.9",
+  "description": "Markdown Logic Express gives your AI assistant Markdown Logic's formatting and conversion services: turn Markdown you supply into polished PDF, DOCX, HTML or EPUB files. No account needed.",
   "author": {
     "name": "Markdown Logic",
     "url": "https://markdownlogic.com/"

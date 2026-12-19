@@ -1,7 +1,7 @@
 {
   "name": "markdown-logic-public",
-  "version": "0.3.8",
-  "description": "Convert your Markdown into PDF, DOCX, HTML or EPUB\u2014no Markdown Logic account required.",
+  "version": "0.3.9",
+  "description": "Markdown Logic Express gives your AI assistant Markdown Logic's formatting and conversion services: turn Markdown you supply into polished PDF, DOCX, HTML or EPUB files. No account needed.",
   "author": {
     "name": "Markdown Logic",
     "url": "https://markdownlogic.com/"
@@ -15,9 +15,9 @@
     "mcp"
   ],
   "interface": {
-    "displayName": "Markdown Logic Public",
+    "displayName": "Markdown Logic Express",
     "shortDescription": "Markdown to PDF, DOCX and more",
-    "longDescription": "Convert your Markdown into PDF, DOCX, HTML or EPUB\u2014no Markdown Logic account required.",
+    "longDescription": "Markdown Logic Express gives your AI assistant Markdown Logic's formatting and conversion services: turn Markdown you supply into polished PDF, DOCX, HTML or EPUB files. No account needed.",
     "developerName": "Markdown Logic",
     "category": "Productivity",
     "websiteURL": "https://markdownlogic.com/",
@@ -87,59 +87,59 @@
         }
       },
       "publication": {
-        "release_notes": "Refreshes anonymous conversion and recovery guidance. No sign-in is required for the public profile.",
+        "release_notes": "Renamed Markdown Logic Express. Anonymous Markdown conversion is unchanged and needs no sign-in.",
         "translations": {
           "es": {
             "subtitle": "Markdown a PDF, DOCX y m\u00e1s",
-            "description": "Convierte tu Markdown a PDF, DOCX, HTML o EPUB sin necesidad de una cuenta de Markdown Logic."
+            "description": "Markdown Logic Express da a tu asistente de IA acceso a los servicios de formato y conversi\u00f3n de Markdown Logic: convierte el Markdown que proporciones en archivos PDF, DOCX, HTML o EPUB. Sin necesidad de cuenta."
           },
           "pt": {
             "subtitle": "Markdown para PDF, DOCX e mais",
-            "description": "Converta Markdown para PDF, DOCX, HTML ou EPUB sem precisar de uma conta Markdown Logic."
+            "description": "O Markdown Logic Express d\u00e1 ao seu assistente de IA acesso aos servi\u00e7os de formata\u00e7\u00e3o e convers\u00e3o do Markdown Logic: converta o Markdown que fornecer em ficheiros PDF, DOCX, HTML ou EPUB. N\u00e3o \u00e9 necess\u00e1ria conta."
           },
           "pt-BR": {
             "subtitle": "Markdown para PDF, DOCX e mais",
-            "description": "Converta Markdown em PDF, DOCX, HTML ou EPUB sem precisar de uma conta Markdown Logic."
+            "description": "O Markdown Logic Express d\u00e1 ao seu assistente de IA acesso aos servi\u00e7os de formata\u00e7\u00e3o e convers\u00e3o do Markdown Logic: converta o Markdown que voc\u00ea fornecer em arquivos PDF, DOCX, HTML ou EPUB. N\u00e3o \u00e9 preciso ter conta."
           },
           "de": {
             "subtitle": "Markdown in PDF, DOCX und mehr",
-            "description": "Konvertieren Sie Markdown in PDF, DOCX, HTML oder EPUB \u2013 ohne Markdown-Logic-Konto."
+            "description": "Markdown Logic Express gibt Ihrem KI-Assistenten Zugriff auf die Formatierungs- und Konvertierungsdienste von Markdown Logic: Wandeln Sie bereitgestelltes Markdown in PDF-, DOCX-, HTML- oder EPUB-Dateien um. Kein Konto erforderlich."
           },
           "it": {
             "subtitle": "Markdown in PDF, DOCX e altro",
-            "description": "Converti Markdown in PDF, DOCX, HTML o EPUB senza un account Markdown Logic."
+            "description": "Markdown Logic Express d\u00e0 al tuo assistente IA accesso ai servizi di formattazione e conversione di Markdown Logic: converti il Markdown che fornisci in file PDF, DOCX, HTML o EPUB. Nessun account necessario."
           },
           "fr": {
             "subtitle": "Markdown en PDF, DOCX et plus",
-            "description": "Convertissez votre Markdown en PDF, DOCX, HTML ou EPUB sans compte Markdown Logic."
+            "description": "Markdown Logic Express donne \u00e0 votre assistant IA l\u2019acc\u00e8s aux services de mise en forme et de conversion de Markdown Logic : convertissez le Markdown que vous fournissez en fichiers PDF, DOCX, HTML ou EPUB. Aucun compte requis."
           },
           "ja": {
             "subtitle": "Markdown\u3092PDF\u30fbDOCX\u306a\u3069\u306b\u5909\u63db",
-            "description": "Markdown Logic\u306e\u30a2\u30ab\u30a6\u30f3\u30c8\u306a\u3057\u3067\u3001Markdown\u3092PDF\u3001DOCX\u3001HTML\u3001EPUB\u306b\u5909\u63db\u3067\u304d\u307e\u3059\u3002"
+            "description": "Markdown Logic Express\u306f\u3001AI\u30a2\u30b7\u30b9\u30bf\u30f3\u30c8\u304b\u3089Markdown Logic\u306e\u66f8\u5f0f\u8a2d\u5b9a\u30fb\u5909\u63db\u30b5\u30fc\u30d3\u30b9\u3092\u4f7f\u3048\u308b\u3088\u3046\u306b\u3057\u307e\u3059\u3002\u63d0\u4f9b\u3057\u305fMarkdown\u3092PDF\u3001DOCX\u3001HTML\u3001EPUB\u30d5\u30a1\u30a4\u30eb\u306b\u5909\u63db\u3057\u307e\u3059\u3002\u30a2\u30ab\u30a6\u30f3\u30c8\u306f\u4e0d\u8981\u3067\u3059\u3002"
           },
           "ko": {
             "subtitle": "Markdown\uc744 PDF, DOCX \ub4f1\uc73c\ub85c \ubcc0\ud658",
-            "description": "Markdown Logic \uacc4\uc815 \uc5c6\uc774 Markdown\uc744 PDF, DOCX, HTML \ub610\ub294 EPUB\uc73c\ub85c \ubcc0\ud658\ud558\uc138\uc694."
+            "description": "Markdown Logic Express\ub294 AI \uc5b4\uc2dc\uc2a4\ud134\ud2b8\uac00 Markdown Logic\uc758 \uc11c\uc2dd \ubc0f \ubcc0\ud658 \uc11c\ube44\uc2a4\ub97c \uc0ac\uc6a9\ud560 \uc218 \uc788\uac8c \ud569\ub2c8\ub2e4. \uc81c\uacf5\ud55c Markdown\uc744 PDF, DOCX, HTML \ub610\ub294 EPUB \ud30c\uc77c\ub85c \ubcc0\ud658\ud558\uc138\uc694. \uacc4\uc815\uc774 \ud544\uc694 \uc5c6\uc2b5\ub2c8\ub2e4."
           },
           "zh": {
             "subtitle": "\u5c06Markdown\u8f6c\u4e3aPDF\u3001DOCX\u7b49\u683c\u5f0f",
-            "description": "\u65e0\u9700 Markdown Logic \u8d26\u6237\uff0c\u5373\u53ef\u5c06 Markdown \u8f6c\u6362\u4e3a PDF\u3001DOCX\u3001HTML \u6216 EPUB\u3002"
+            "description": "Markdown Logic Express \u8ba9\u4f60\u7684 AI \u52a9\u624b\u4f7f\u7528 Markdown Logic \u7684\u6392\u7248\u4e0e\u8f6c\u6362\u670d\u52a1\uff1a\u5c06\u4f60\u63d0\u4f9b\u7684 Markdown \u8f6c\u6362\u4e3a PDF\u3001DOCX\u3001HTML \u6216 EPUB \u6587\u4ef6\u3002\u65e0\u9700\u8d26\u6237\u3002"
           },
           "zh-TW": {
             "subtitle": "\u5c07Markdown\u8f49\u70baPDF\u3001DOCX\u7b49\u683c\u5f0f",
-            "description": "\u7121\u9700 Markdown Logic \u5e33\u6236\uff0c\u5373\u53ef\u5c07 Markdown \u8f49\u63db\u70ba PDF\u3001DOCX\u3001HTML \u6216 EPUB\u3002"
+            "description": "Markdown Logic Express \u8b93\u4f60\u7684 AI \u52a9\u624b\u4f7f\u7528 Markdown Logic \u7684\u6392\u7248\u8207\u8f49\u63db\u670d\u52d9\uff1a\u5c07\u4f60\u63d0\u4f9b\u7684 Markdown \u8f49\u63db\u70ba PDF\u3001DOCX\u3001HTML \u6216 EPUB \u6a94\u6848\u3002\u7121\u9700\u5e33\u6236\u3002"
           },
           "hi": {
             "subtitle": "Markdown \u0938\u0947 PDF, DOCX \u0914\u0930 \u0905\u0927\u093f\u0915",
-            "description": "Markdown Logic \u0916\u093e\u0924\u0947 \u0915\u0947 \u092c\u093f\u0928\u093e Markdown \u0915\u094b PDF, DOCX, HTML \u092f\u093e EPUB \u092e\u0947\u0902 \u092c\u0926\u0932\u0947\u0902\u0964"
+            "description": "Markdown Logic Express \u0906\u092a\u0915\u0947 AI \u0938\u0939\u093e\u092f\u0915 \u0915\u094b Markdown Logic \u0915\u0940 \u092b\u093c\u0949\u0930\u094d\u092e\u0948\u091f\u093f\u0902\u0917 \u0914\u0930 \u0930\u0942\u092a\u093e\u0902\u0924\u0930\u0923 \u0938\u0947\u0935\u093e\u0913\u0902 \u0924\u0915 \u092a\u0939\u0941\u0901\u091a \u0926\u0947\u0924\u093e \u0939\u0948: \u0905\u092a\u0928\u093e Markdown PDF, DOCX, HTML \u092f\u093e EPUB \u092b\u093c\u093e\u0907\u0932\u094b\u0902 \u092e\u0947\u0902 \u092c\u0926\u0932\u0947\u0902\u0964 \u0916\u093e\u0924\u0947 \u0915\u0940 \u091c\u093c\u0930\u0942\u0930\u0924 \u0928\u0939\u0940\u0902 \u0939\u0948\u0964"
           },
           "bn": {
             "subtitle": "Markdown \u09a5\u09c7\u0995\u09c7 PDF \u0993 \u0986\u09b0\u0993",
-            "description": "Markdown Logic \u0985\u09cd\u09af\u09be\u0995\u09be\u0989\u09a8\u09cd\u099f \u099b\u09be\u09a1\u09bc\u09be\u0987 Markdown-\u0995\u09c7 PDF, DOCX, HTML \u09ac\u09be EPUB-\u098f \u09b0\u09c2\u09aa\u09be\u09a8\u09cd\u09a4\u09b0 \u0995\u09b0\u09c1\u09a8\u0964"
+            "description": "Markdown Logic Express \u0986\u09aa\u09a8\u09be\u09b0 AI \u09b8\u09b9\u0995\u09be\u09b0\u09c0\u0995\u09c7 Markdown Logic-\u098f\u09b0 \u09ab\u09b0\u09ae\u09cd\u09af\u09be\u099f\u09bf\u0982 \u0993 \u09b0\u09c2\u09aa\u09be\u09a8\u09cd\u09a4\u09b0 \u09b8\u09c7\u09ac\u09be \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0\u09c7\u09b0 \u09b8\u09c1\u09af\u09cb\u0997 \u09a6\u09c7\u09af\u09bc: \u0986\u09aa\u09a8\u09be\u09b0 \u09a6\u09c7\u0993\u09af\u09bc\u09be Markdown-\u0995\u09c7 PDF, DOCX, HTML \u09ac\u09be EPUB \u09ab\u09be\u0987\u09b2\u09c7 \u09b0\u09c2\u09aa\u09be\u09a8\u09cd\u09a4\u09b0 \u0995\u09b0\u09c1\u09a8\u0964 \u0995\u09cb\u09a8\u09cb \u0985\u09cd\u09af\u09be\u0995\u09be\u0989\u09a8\u09cd\u099f \u09b2\u09be\u0997\u09ac\u09c7 \u09a8\u09be\u0964"
           },
           "bn-BD": {
             "subtitle": "Markdown \u09a5\u09c7\u0995\u09c7 PDF \u0993 \u0986\u09b0\u0993",
-            "description": "Markdown Logic \u0985\u09cd\u09af\u09be\u0995\u09be\u0989\u09a8\u09cd\u099f \u099b\u09be\u09a1\u09bc\u09be\u0987 Markdown-\u0995\u09c7 PDF, DOCX, HTML \u09ac\u09be EPUB-\u098f \u09b0\u09c2\u09aa\u09be\u09a8\u09cd\u09a4\u09b0 \u0995\u09b0\u09c1\u09a8\u0964"
+            "description": "Markdown Logic Express \u0986\u09aa\u09a8\u09be\u09b0 AI \u09b8\u09b9\u0995\u09be\u09b0\u09c0\u0995\u09c7 Markdown Logic-\u098f\u09b0 \u09ab\u09b0\u09ae\u09cd\u09af\u09be\u099f\u09bf\u0982 \u0993 \u09b0\u09c2\u09aa\u09be\u09a8\u09cd\u09a4\u09b0 \u09b8\u09c7\u09ac\u09be \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0\u09c7\u09b0 \u09b8\u09c1\u09af\u09cb\u0997 \u09a6\u09c7\u09af\u09bc: \u0986\u09aa\u09a8\u09be\u09b0 \u09a6\u09c7\u0993\u09af\u09bc\u09be Markdown-\u0995\u09c7 PDF, DOCX, HTML \u09ac\u09be EPUB \u09ab\u09be\u0987\u09b2\u09c7 \u09b0\u09c2\u09aa\u09be\u09a8\u09cd\u09a4\u09b0 \u0995\u09b0\u09c1\u09a8\u0964 \u0995\u09cb\u09a8\u09cb \u0985\u09cd\u09af\u09be\u0995\u09be\u0989\u09a8\u09cd\u099f \u09b2\u09be\u0997\u09ac\u09c7 \u09a8\u09be\u0964"
           }
         }
       }

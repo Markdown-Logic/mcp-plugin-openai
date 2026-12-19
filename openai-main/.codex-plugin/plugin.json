@@ -1,6 +1,6 @@
 {
   "name": "markdown-logic",
-  "version": "0.3.8",
+  "version": "0.3.9",
   "description": "Create, revise and share Markdown documents with your AI assistant, and render polished PDFs, DOCX and more. In Agent Workspaces, coordinate assignments and subtasks, track progress, review evidence and link work to requirements. Markdown Logic requires an account, with Free and Paid plans available.",
   "author": {
     "name": "Markdown Logic",
@@ -91,7 +91,7 @@
         }
       },
       "publication": {
-        "release_notes": "Adds the standalone Agent Workspace Collaboration & Oversight skill and updates guidance for requirements, task hierarchy, assignments and review evidence.",
+        "release_notes": "Declares the Markdown Logic sign-in addresses and states that an account is required, with Free and Paid plans available.",
         "translations": {
           "es": {
             "subtitle": "Documentos, tareas y agentes",

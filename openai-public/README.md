@@ -1,6 +1,6 @@
-# Markdown Logic Public
+# Markdown Logic Express
 
-Convert your Markdown into PDF, DOCX, HTML or EPUB—no Markdown Logic account required.
+Markdown Logic Express gives your AI assistant Markdown Logic's formatting and conversion services: turn Markdown you supply into polished PDF, DOCX, HTML or EPUB files. No account needed.
 
 ## Connection
 
