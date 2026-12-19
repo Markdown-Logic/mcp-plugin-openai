@@ -10,7 +10,7 @@ Endpoint: `https://mcp.markdownlogic.com`
 
 Authentication: `oauth`
 
-Markdown Logic requires an account, with Free and Paid plans available. Use this package’s declared hosted Markdown Logic connection and complete browser OAuth if prompted. Do not add another server or place credentials in the plugin configuration.
+Markdown Logic requires an account. Use this package’s declared hosted Markdown Logic connection and complete browser OAuth if prompted. Do not add another server or place credentials in the plugin configuration.
 
 The package includes remote-server configuration and workflow Skills. Skills provide instructions; they grant no permissions and add no server tools. Call only the tools actually advertised by the connected server. Available tools, team membership, account permissions, OAuth scopes and plan limits govern authenticated operations. Confirm the intended project and audience before writing or sharing. Existing project audiences can include newly created documents; a request to create a document does not make its destination private.
 
