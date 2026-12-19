@@ -6,9 +6,32 @@
         "com.openai": {
           "auth": {
             "type": "oauth",
+            "authorizationServerBase": "https://auth.markdownlogic.com",
             "authorizationUrl": "https://auth.markdownlogic.com/oauth/authorize",
             "tokenUrl": "https://auth.markdownlogic.com/oauth/token",
             "registrationUrl": "https://auth.markdownlogic.com/register",
+            "revocationUrl": "https://auth.markdownlogic.com/oauth/revoke",
+            "resource": "https://mcp.markdownlogic.com",
+            "scopesSupported": [
+              "documents:read",
+              "documents:write",
+              "projects:read",
+              "releases:read"
+            ],
+            "defaultScopes": [
+              "documents:read",
+              "documents:write",
+              "projects:read",
+              "releases:read"
+            ],
+            "baseScopes": [],
+            "tokenEndpointAuthMethodsSupported": [
+              "client_secret_basic",
+              "client_secret_post",
+              "none"
+            ],
+            "authorizationResponseIssParameterSupported": false,
+            "oidcEnabled": true,
             "client": {
               "mode": "dcr"
             }
