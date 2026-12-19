@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def build(destination):
  destination.mkdir(parents=True,exist_ok=True);archives=[]
- for profile in ['main','public']:
+ for profile in ['main','express']:
   root=ROOT/('openai-'+profile);manifest=json.loads((root/'.codex-plugin/plugin.json').read_text());version=manifest['version'];dest=destination/f'openai-{profile}-{version}.zip'
   with zipfile.ZipFile(dest,'x',compression=zipfile.ZIP_STORED) as z:
    for p in sorted(root.rglob('*')):

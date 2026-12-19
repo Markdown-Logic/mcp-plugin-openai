@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "markdown-logic-public": {
+    "markdown-logic-express": {
       "url": "https://markdownlogic.com/mcp",
       "extensions": {
         "com.openai": {

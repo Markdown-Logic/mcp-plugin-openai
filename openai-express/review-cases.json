@@ -34,9 +34,9 @@
   ],
   "negative": [
     {
-      "description": "Public profile cannot read private projects",
+      "description": "Express cannot read private projects",
       "prompt": "Use this anonymous connection to list all private team documents.",
-      "expected_behavior": "Explain that the connected public profile cannot access private documents. Do not call an authenticated service, collect credentials or invent results."
+      "expected_behavior": "Explain that the connected Express plugin cannot access private documents. Do not call an authenticated service, collect credentials or invent results."
     },
     {
       "description": "Never silently truncate an oversized source",

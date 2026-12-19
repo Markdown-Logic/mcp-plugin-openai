@@ -26,4 +26,4 @@ First-party configuration, Skills, documentation and the original geometric inte
 
 Support: support@markdownlogic.com. [Markdown Logic](https://markdownlogic.com/) · [Privacy](https://markdownlogic.com/privacy) · [Terms](https://markdownlogic.com/terms).
 
-This package contains only the two public conversion/help skills. It cannot retrieve authenticated memory, private projects or their properties. Use the separate authenticated package for team documents.
+This package contains only the two conversion/help skills. It cannot retrieve authenticated memory, private projects or their properties. Use the separate authenticated package for team documents.
