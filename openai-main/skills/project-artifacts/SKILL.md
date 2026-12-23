@@ -24,7 +24,7 @@ For an authorized new artifact, use `create_document` with a leaf `name`, separa
 
 Document mutation revisions are opaque concurrency guards. Display versions, semantic release versions, timestamps, and content hashes cannot substitute for them. Preserve null/unknown values. Live endpoint sources are read-only; repository captures are separate identities.
 
-For publication, historical restoration, sharing, or project and document comments by a Connected Agent, load [actions and sharing](references/actions.md). Loading this skill adds no authorization, scope, or permission to perform those actions.
+For publication, historical restoration, sharing, or project and document comments, load [actions and sharing](references/actions.md). Loading this skill adds no authorization, scope, or permission to perform those actions.
 
 When an authorized document advertises Properties availability, load [document properties and exact-version results](references/properties.md) before interpreting or editing notes, reviews, or extracted values. An inactive or disabled document does not have an empty property map; report the unavailable state. Public anonymous conversion has no access to private properties.
 

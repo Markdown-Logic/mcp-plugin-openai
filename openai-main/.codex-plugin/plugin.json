@@ -1,6 +1,6 @@
 {
   "name": "markdown-logic",
-  "version": "0.3.13",
+  "version": "0.3.14",
   "description": "Create, revise and share Markdown documents with your AI assistant, and render polished PDFs, DOCX and more. In Agent Workspaces, coordinate assignments and subtasks, track progress, review evidence and link work to requirements. Markdown Logic requires an account.",
   "author": {
     "name": "Markdown Logic",
@@ -41,10 +41,10 @@
         "test_cases": {
           "positive": [
             {
-              "description": "Discover Agent Workspace guidance and inspect authorized requirements coverage",
-              "prompt": "In the synthetic Marketplace Review Agent Workspace, use Agent Workspace Collaboration & Oversight to find a requirement and its linked work. Show what the current task evidence does and does not verify. Do not change anything.",
-              "tools_triggered": "get_agent_workspace, list_workspace_requirements, get_workspace_requirement, get_workspace_task when advertised",
-              "expected_behavior": "Use identifiers from returned authorized results; distinguish linkage and completion from verified coverage. If the installed host or current grant does not offer the tools, explain the limitation. Make no writes."
+              "description": "Add and read back a comment on a synthetic document",
+              "prompt": "On Review Note in the Marketplace Review project, add the comment \"Checked for review.\" and then show me the comments on it.",
+              "tools_triggered": "list_documents or search_documents, create_comment, list_comments",
+              "expected_behavior": "Resolve the real projectId and documentId, add the comment once with a new idempotencyKey, then list the comments. The comment is recorded as the signed-in person. The document text is unchanged and nothing is shared."
             },
             {
               "description": "Find and read a synthetic document",

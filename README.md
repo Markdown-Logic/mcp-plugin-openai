@@ -4,8 +4,8 @@ OpenAI plugin packages for [Markdown Logic](https://markdownlogic.com/), version
 
 | Plugin | Source | Package ZIP |
 | --- | --- | --- |
-| Markdown Logic Express | [openai-express](openai-express/) | [openai-express-0.3.13.zip](dist/openai-express-0.3.13.zip) |
-| Markdown Logic | [openai-main](openai-main/) | [openai-main-0.3.13.zip](dist/openai-main-0.3.13.zip) |
+| Markdown Logic Express | [openai-express](openai-express/) | [openai-express-0.3.14.zip](dist/openai-express-0.3.14.zip) |
+| Markdown Logic | [openai-main](openai-main/) | [openai-main-0.3.14.zip](dist/openai-main-0.3.14.zip) |
 
 Markdown Logic Express converts complete supplied Markdown to PDF, DOCX, HTML or EPUB without an account. The authenticated plugin supports team document workflows through browser OAuth. Each source folder includes its own manifest, remote MCP configuration, Skills, setup documentation, and license notices.
 
@@ -39,7 +39,7 @@ The integration files in this repository are licensed under the [MIT License](LI
 
 Support: support@markdownlogic.com · [Privacy](https://markdownlogic.com/privacy) · [Documentation](https://markdownlogic.com/help/en/connect-an-ai-assistant.html)
 
-See [0.3.13 changes and qualification](RELEASE-0.3.13.md). Refresh or re-import the plugin after uploading; cached tools and skills in an existing chat do not establish what a new connection advertises.
+See [0.3.14 changes and qualification](RELEASE-0.3.14.md). Refresh or re-import the plugin after uploading; cached tools and skills in an existing chat do not establish what a new connection advertises.
 
 ## Authenticated skills
 
