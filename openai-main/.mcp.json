@@ -32,6 +32,17 @@
             ],
             "authorizationResponseIssParameterSupported": false,
             "oidcEnabled": true,
+            "oidcConfigurationUrl": "https://auth.markdownlogic.com/.well-known/openid-configuration",
+            "oidcScopesSupported": [
+              "documents:read",
+              "documents:write",
+              "projects:read",
+              "releases:read",
+              "access-keys:manage",
+              "git:read",
+              "admin:*",
+              "notifications:manage"
+            ],
             "client": {
               "mode": "dcr"
             }
